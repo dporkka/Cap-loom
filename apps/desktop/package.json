@@ -53,7 +53,7 @@
     "@ts-rest/core": "^3.52.1",
     "@types/react-tooltip": "^4.2.4",
     "cva": "npm:class-variance-authority@^0.7.0",
-    "effect": "^3.7.2",
+    "effect": "^3.20.0",
     "mp4box": "^0.5.2",
     "posthog-js": "^1.215.3",
     "solid-js": "^1.9.3",
@@ -77,7 +77,7 @@
     "@types/uuid": "^9.0.8",
     "cross-env": "^7.0.3",
     "typescript": "^5.8.3",
-    "vite": "^6.3.5",
+    "vite": "^6.4.2",
     "vite-tsconfig-paths": "^5.0.1"
   }
 }
